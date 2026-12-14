@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Treasure Piece 2027 — College Tech Fest</title>
+<meta name="description" content="Treasure Piece 2027: a pirate-themed college technology festival. Coding, robotics, hackathon and gaming." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link href="https://fonts.googleapis.com/css2?family=Pirata+One&family=Bangers&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<!-- ============ NAVIGATION ============ -->
+<header class="nav" id="nav">
+  <a href="#home" class="logo">
+    <svg viewBox="0 0 64 64" class="jolly" aria-hidden="true"><!-- straw hat jolly roger -->
+      <circle cx="32" cy="36" r="16" fill="#f4ecd8"/>
+      <ellipse cx="32" cy="22" rx="24" ry="5" fill="#e9b949"/>
+      <path d="M18 22c0-10 28-10 28 0z" fill="#e9b949"/>
+      <rect x="18" y="18" width="28" height="4" fill="#d62828"/>
+      <circle cx="26" cy="36" r="4" fill="#111"/><circle cx="38" cy="36" r="4" fill="#111"/>
+      <path d="M28 46h8" stroke="#111" stroke-width="3"/>
+    </svg>
+    <span>Treasure<b>Piece</b></span>
+  </a>
+  <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  <nav>
+    <ul class="links" id="links">
+      <li><a href="#home" class="active">Home</a></li>
+      <li><a href="#events">Events</a></li>
+      <li><a href="#schedule">Schedule</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="#register" class="btn btn-small">Join the Crew</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+<!-- ============ HERO ============ -->
+<section class="hero" id="home">
+  <div class="waves" aria-hidden="true"></div>
+  <div class="hero-inner">
+    <p class="tag">⚓ The Grand Line of Tech awaits</p>
+    <h1>TREASURE<br><span>PIECE</span> 2027</h1>
+    <p class="lead">Set sail on a three-day voyage of code, circuits and competition. Assemble your crew, conquer the challenges, and claim the ultimate treasure!</p>
+    <div class="countdown" id="countdown" aria-label="Countdown to the festival">
+      <div><b id="cd-d">00</b><small>Days</small></div>
+      <div><b id="cd-h">00</b><small>Hours</small></div>
+      <div><b id="cd-m">00</b><small>Mins</small></div>
+      <div><b id="cd-s">00</b><small>Secs</small></div>
+    </div>
+    <div class="hero-cta">
+      <a href="#register" class="btn">🏴‍☠️ Register Now</a>
+      <a href="#events" class="btn btn-ghost">Explore Events</a>
+    </div>
+  </div>
+  <!-- Wanted poster -->
+  <div class="wanted" aria-hidden="true">
+    <h3>WANTED</h3>
+    <div class="wanted-img">🧑‍💻</div>
+    <p class="wanted-name">YOU — The Coder</p>
+    <p class="bounty">฿ 1,000,000,000</p>
+    <small>Dead or Alive · March 12–14, 2027</small>
+  </div>
+</section>
+
+<!-- ============ EVENTS ============ -->
+<section class="section" id="events">
+  <h2 class="title"><span>☠</span> Events <span>☠</span></h2>
+  <p class="subtitle">Choose your island. Every crew has its battle.</p>
+  <div class="cards">
+    <article class="card reveal">
+      <div class="icon">💻</div>
+      <h3>Code Combat</h3>
+      <p class="crew">Coding Competition</p>
+      <p>Battle through algorithmic puzzles as fierce as the Marines. Fastest, cleanest code wins the bounty.</p>
+      <button class="btn btn-small" data-event="coding">Register</button>
+    </article>
+    <article class="card reveal">
+      <div class="icon">🤖</div>
+      <h3>Franky's Workshop</h3>
+      <p class="crew">Robotics</p>
+      <p>Build a SUPER robot that races, fights and survives the arena. Cola-powered engines optional.</p>
+      <button class="btn btn-small" data-event="robotics">Register</button>
+    </article>
+    <article class="card reveal">
+      <div class="icon">🗺️</div>
+      <h3>Grand Line Hackathon</h3>
+      <p class="crew">Hackathon</p>
+      <p>36 hours, one crew, one big idea. Chart a solution to real-world problems and pitch to the Yonko judges.</p>
+      <button class="btn btn-small" data-event="hackathon">Register</button>
+    </article>
+    <article class="card reveal">
+      <div class="icon">🎮</div>
+      <h3>Pirate Arena</h3>
+      <p class="crew">Gaming</p>
+      <p>Squad up for esports showdowns. Only the strongest crew becomes King of the Arena.</p>
+      <button class="btn btn-small" data-event="gaming">Register</button>
+    </article>
+  </div>
+</section>
+
+<!-- ============ SCHEDULE ============ -->
+<section class="section alt" id="schedule">
+  <h2 class="title"><span>🧭</span> Voyage Log <span>🧭</span></h2>
+  <p class="subtitle">Three days on the Grand Line.</p>
+  <div class="tabs" role="tablist">
+    <button class="tab active" role="tab" aria-selected="true" data-day="1">Day 1 · Mar 12</button>
+    <button class="tab" role="tab" aria-selected="false" data-day="2">Day 2 · Mar 13</button>
+    <button class="tab" role="tab" aria-selected="false" data-day="3">Day 3 · Mar 14</button>
+  </div>
+  <ol class="timeline" id="timeline"></ol>
+</section>
+
+<!-- ============ REGISTRATION ============ -->
+<section class="section" id="register">
+  <h2 class="title"><span>📜</span> Join the Crew <span>📜</span></h2>
+  <p class="subtitle">Sign the pirate's oath and claim your spot.</p>
+  <form class="scroll-form" id="form" novalidate>
+    <label>Name<input id="name" name="name" placeholder="Monkey D. Luffy" required /></label>
+    <label>Email<input id="email" name="email" type="email" placeholder="luffy@strawhat.sea" required /></label>
+    <label>College<input id="college" name="college" placeholder="East Blue Institute of Tech" required /></label>
+    <label>Event
+      <select id="event" name="event" required>
+        <option value="">— Choose your island —</option>
+        <option value="coding">Coding Competition</option>
+        <option value="robotics">Robotics</option>
+        <option value="hackathon">Hackathon</option>
+        <option value="gaming">Gaming</option>
+      </select>
+    </label>
+    <p class="error" id="error" role="alert"></p>
+    <button type="submit" class="btn">Set Sail! ⛵</button>
+  </form>
+  <div class="success" id="success" hidden>
+    <div class="big">🏴‍☠️</div>
+    <h3>Welcome aboard, <span id="s-name"></span>!</h3>
+    <p id="s-msg"></p>
+    <button class="btn btn-ghost" id="again">Register another pirate</button>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="section alt" id="contact">
+  <h2 class="title"><span>🐌</span> Den Den Mushi <span>🐌</span></h2>
+  <p class="subtitle">Call the crew — we'll answer from any sea.</p>
+  <div class="contact-grid">
+    <div class="contact-card"><div class="icon">✉️</div><h3>Email</h3><a href="mailto:crew@treasurepiece2027.edu">crew@treasurepiece2027.edu</a></div>
+    <div class="contact-card"><div class="icon">📞</div><h3>Phone</h3><a href="tel:+911234567890">+91 12345 67890</a></div>
+    <div class="contact-card"><div class="icon">📍</div><h3>Port</h3><p>Main Campus Auditorium, Thousand Sunny Block</p></div>
+  </div>
+  <div class="socials">
+    <a href="#" aria-label="Instagram">IG</a><a href="#" aria-label="X">X</a><a href="#" aria-label="YouTube">YT</a><a href="#" aria-label="LinkedIn">IN</a>
+  </div>
+</section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <p class="foot-links"><a href="#home">Home</a> · <a href="#events">Events</a> · <a href="#schedule">Schedule</a> · <a href="#register">Register</a> · <a href="#contact">Contact</a></p>
+  <p>© 2027 Treasure Piece Tech Fest. Fan-inspired theme; One Piece belongs to Eiichiro Oda.</p>
+</footer>
+
+<button class="top" id="top" aria-label="Back to top">⚓</button>
+<script src="script.js"></script>
+</body>
+</html>
